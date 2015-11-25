@@ -5,6 +5,3 @@ Wiki主要是Libgdx  Cross-plateform Game Development Cookbook一书自己按照
 
    PS： 分享自己在csdn上传的2本关于libgdx的书   http://download.csdn.net/detail/zqiang_55/8910325
         有金钱能力的还是要去支持一下原作者
-  
-
-   *dff
